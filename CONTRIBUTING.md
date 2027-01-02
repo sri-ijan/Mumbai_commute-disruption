@@ -22,6 +22,12 @@ Thank you for contributing to **Mumbai Commute Disruption Diff** as part of **Wi
 
 ---
 
+## ♿ Accessibility
+
+For any UI change, go through the [Accessibility Audit Checklist](docs/A11Y_CHECKLIST.md) before opening your pull request.
+
+---
+
 ## 🛠️ Local Setup Instructions
 
 ### Prerequisites

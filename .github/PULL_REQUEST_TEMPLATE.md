@@ -21,3 +21,4 @@ N/A
 - [ ] `npm run build` passes
 - [ ] Issue linked above (`Closes #...`)
 - [ ] Screenshots added (if UI changed)
+- [ ] [Accessibility checklist](../docs/A11Y_CHECKLIST.md) completed (if UI changed)
